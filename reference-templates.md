@@ -15,3 +15,5 @@ https://www.uplabs.com/
 https://materializecss.com/icons.html - same reference on mdl 
 
 https://stackoverflow.com/questions/31350822/material-design-lite-navigation - mdl naviagation dropdown
+
+https://jsfiddle.net/VamosErik88/HTHnW/651/ - notification drawyer from right hand side
