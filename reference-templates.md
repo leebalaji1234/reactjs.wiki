@@ -11,3 +11,5 @@ https://github.com/material-components/material-components-web
 https://www.materialpalette.com/
 
 https://www.uplabs.com/
+
+https://materializecss.com/icons.html - same reference on mdl 
