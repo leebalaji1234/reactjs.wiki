@@ -13,3 +13,5 @@ https://www.materialpalette.com/
 https://www.uplabs.com/
 
 https://materializecss.com/icons.html - same reference on mdl 
+
+https://stackoverflow.com/questions/31350822/material-design-lite-navigation - mdl naviagation dropdown
