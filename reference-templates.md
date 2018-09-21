@@ -20,3 +20,4 @@ https://jsfiddle.net/VamosErik88/HTHnW/651/ - notification drawyer from right ha
 
 https://tleunen.github.io/react-mdl/components/layout/
 
+https://codepen.io/anon/pen/NLJvVG - counter example
