@@ -18,6 +18,6 @@ https://stackoverflow.com/questions/31350822/material-design-lite-navigation - m
 
 https://jsfiddle.net/VamosErik88/HTHnW/651/ - notification drawyer from right hand side
 
-https://tleunen.github.io/react-mdl/components/layout/
+https://tleunen.github.io/react-mdl/components/layout/ - to get the material js
 
 https://codepen.io/anon/pen/NLJvVG - counter example
