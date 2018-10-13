@@ -1,0 +1,1 @@
+Call external Javascript function from react components - https://stackoverflow.com/questions/35082047/call-external-javascript-function-from-react-components
